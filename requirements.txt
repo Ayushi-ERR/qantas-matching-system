@@ -1,0 +1,6 @@
+streamlit
+pandas
+fuzzywuzzy
+plotly
+openpyxl
+python-Levenshtein
